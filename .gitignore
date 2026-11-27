@@ -1,0 +1,31 @@
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Raw data and generated files
+data/
+ipl.db
+tuned_models.joblib
+
+# Power BI (remove these two lines when adding it later)
+powerbi_data/

@@ -1,0 +1,7 @@
+model,log_loss,brier,roc_auc,accuracy
+3. Logistic (all features),0.4525,0.1503,0.864,0.7738
+2. Logistic (required rate only),0.5014,0.1672,0.8334,0.7427
+4. Random forest,0.5278,0.1656,0.8382,0.7473
+5. Gradient boosting (sklearn),0.5408,0.1766,0.8285,0.744
+6. XGBoost,0.6744,0.1994,0.8125,0.729
+1. Baseline (constant win rate),0.6923,0.2496,0.4762,0.5262

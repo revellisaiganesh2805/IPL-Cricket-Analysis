@@ -1,0 +1,12 @@
+test,statistic,p_value,significant
+Toss winner wins > 50%?,51.4% (n=1161),0.348,False
+Toss decision (bat vs field) and win,"chi2=6.22, V=0.075",0.013,True
+Bat first wins != 50%?,46.0% (n=1161),0.007,True
+Bat first win % differs by season,chi2=18.1,0.381,False
+Trend in bat first win % over seasons,rho=0.26,0.289,False
+Bat first win % differs by venue,chi2=8.6,0.734,False
+1st innings score differs by venue,H=23.4,0.025,True
+Scores rise with season (Spearman),rho=0.28,6.41e-23,True
+1st innings: 2016-25 vs 2008-15,d=0.47,1.91e-15,True
+1st innings: 2024-25 vs earlier,d=0.79,1.42e-12,True
+Target band vs result,"chi2=200.3, V=0.42",3.22e-42,True

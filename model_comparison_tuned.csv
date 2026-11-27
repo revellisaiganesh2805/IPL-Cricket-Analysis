@@ -1,0 +1,9 @@
+model,log_loss,brier,roc_auc,accuracy,seconds,best_params
+Logistic (all features),0.4524560617868115,0.1502932507480983,0.863992575133491,0.7738095238095238,5,{'logisticregression__C': 1}
+Logistic (lean features),0.45489914192362374,0.15103176517343028,0.8626261341759839,0.7723080223080223,0,{'logisticregression__C': 0.1}
+XGBoost (lean features),0.45659633623385737,0.15193579013218236,0.8607283478928054,0.7698948948948949,11,"{'colsample_bytree': 0.6293899908000085, 'learning_rate': 0.07277150634170934, 'max_depth': 3, 'min_child_weight': 10, 'n_estimators': 153, 'reg_lambda': 8.48876216140871, 'subsample': 0.5924272277627636}"
+Gradient boosting (lean features),0.4579064603068517,0.15225988603485036,0.8599733465147437,0.7675890175890175,6,"{'l2_regularization': 0.4159837801719407, 'learning_rate': 0.05799370652786116, 'max_depth': 2, 'max_iter': 351, 'max_leaf_nodes': 15, 'min_samples_leaf': 90}"
+Random forest (lean features),0.4609096692528188,0.15355986531507682,0.8576298571631329,0.767910767910768,34,"{'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 40}"
+XGBoost (all features),0.4631362724740958,0.15416853720179624,0.8566605713601564,0.7636743886743886,12,"{'colsample_bytree': 0.5499874579090014, 'learning_rate': 0.03958189513876493, 'max_depth': 2, 'min_child_weight': 40, 'n_estimators': 251, 'reg_lambda': 12.759686136280079, 'subsample': 0.5282057895135501}"
+Gradient boosting (all features),0.4637512988154876,0.1541750318418151,0.8563522476997845,0.7634062634062634,7,"{'l2_regularization': 8.906204386161678, 'learning_rate': 0.040482984757722995, 'max_depth': 2, 'max_iter': 234, 'max_leaf_nodes': 8, 'min_samples_leaf': 378}"
+Random forest (all features),0.4659922628111944,0.15562536313242153,0.8534749965844022,0.7616366366366366,48,"{'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 40}"
