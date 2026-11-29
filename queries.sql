@@ -1,8 +1,3 @@
--- ============================================================
--- IPL Cricket Analysis - Part 3: SQL queries
--- Run ONE query at a time: highlight it with the mouse, then press Ctrl+Enter
--- ============================================================
-
 -- Q1. Team win record (excludes no-result matches)
 WITH team_games AS (
     SELECT team1 AS team, winner FROM matches WHERE winner IS NOT NULL
@@ -18,7 +13,7 @@ GROUP BY team
 HAVING played >= 30
 ORDER BY win_pct DESC;
 
--- Q2. Does winning the toss help? (overall)
+-- Q2. Does winning the toss help? 
 SELECT COUNT(*) AS matches,
        SUM(toss_winner_won_match) AS toss_winner_won,
        ROUND(100.0 * SUM(toss_winner_won_match) / COUNT(*), 1) AS toss_win_pct
@@ -129,11 +124,6 @@ SELECT m.match_date, m.team1 AS batting_team, m.inn1_runs AS total, m.team2 AS o
 FROM matches m
 ORDER BY m.inn1_runs DESC
 LIMIT 10;
-
--- ============================================================
--- FULL VERSION ADDITIONS: Q13 to Q26
--- Player-level deep dives, season awards, chase analysis
--- ============================================================
 
 -- Q13. Best finishers: batters in the death overs (16-20), min 300 balls
 SELECT batter,
