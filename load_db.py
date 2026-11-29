@@ -1,5 +1,5 @@
 """
-Part 2: Load IPL.csv into a clean SQLite database (ipl.db).
+Load IPL.csv into a clean SQLite database (ipl.db).
 
 Run from the "IPL Cricket Analysis" folder:
     python load_db.py
@@ -30,7 +30,6 @@ TEAM_MAP = {
     "Rising Pune Supergiants": "Rising Pune Supergiant",
 }
 
-# (keyword in lowercase venue name, clean venue name, city)
 VENUE_RULES = [
     ("arun jaitley", "Arun Jaitley Stadium", "Delhi"),
     ("feroz shah kotla", "Arun Jaitley Stadium", "Delhi"),
